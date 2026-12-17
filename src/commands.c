@@ -23,6 +23,10 @@ void exec_commands(char **tokens)
         else {
                 pid_t status = 0;
                 waitpid(id, &status, 0);
+
+                if (strcmp(tokens[0], "clear") == 0 && tokens[1] == NULL) {
+                        sh_greeter();
+                } 
         }
 }
 
