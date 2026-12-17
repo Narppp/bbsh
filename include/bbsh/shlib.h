@@ -7,6 +7,7 @@
 */
 #include <errno.h>
 #include <stdio.h>
+#include <limits.h>
 #include <stdint.h>
 #include <stdlib.h>
 #include <string.h>
@@ -15,7 +16,11 @@
 #include <sys/types.h>
 #include <sys/wait.h>
 
-#define CURR_DIR 1024
-#define PROMPT_SIZE 128
+struct Shell {
+        char directory[PATH_MAX];
+        char *buffer;
+        char **tokens;
+        uint16_t token_amount;
+};
 
 #endif
