@@ -1,11 +1,12 @@
 # bbsh
 
-## Current Version: v0.02
+## Current Version: v0.03
 What I have added so far:
 - Dynamic input from scratch
 - String parsers and Tokenizers from scratch
 - Executing external commands with execvp
 - Making my own commands (help, jmp, exit)
+- Shell Greeter
 
 This is a Baby Shell that I made in C, using POSIX functions to try and understand how a terminal works under the hood.
 
