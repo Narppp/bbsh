@@ -3,6 +3,17 @@
 #include <bbsh/utils.h>
 #include <bbsh/inputs.h>
 
+void sh_greeter(void)
+{
+        printf(" _     _          _\n"
+               "| |__ | |__  ___ | |__\n"
+               "| '_ \\| '_ \\/ __|| '_ \\\n"
+               "| |_) | |_) \\__ \\| | | |\n"
+               "|_.__/|_.__/|___/|_| |_|\n"
+               "   Baby Shell\n\n");
+        fflush(stdout);
+}
+
 char *get_dir(char *directory)
 {
         if (getcwd(directory, PATH_MAX) == NULL) {
